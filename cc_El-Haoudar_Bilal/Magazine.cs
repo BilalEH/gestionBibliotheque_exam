@@ -11,7 +11,7 @@ namespace cc_El_Haoudar_Bilal
         public int numero { get; set; }
         public Magazine(Guid id, string titre, string auteur, int annee, int numero) : base(id, titre, auteur, annee)
         {
-            numero = numero;
+            this.numero = numero;
         }
 
         public override void afficher_details()

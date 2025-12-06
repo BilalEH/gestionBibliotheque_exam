@@ -7,6 +7,7 @@ namespace cc_El_Haoudar_Bilal
         static void Main(string[] args)
         {
             bibliotheque biblio = new bibliotheque();
+            biblio.Charger("bibliothèque_sauvegarde.txt");
             bool continuer = true;
 
             while (continuer)

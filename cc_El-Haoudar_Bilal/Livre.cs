@@ -11,7 +11,7 @@ namespace cc_El_Haoudar_Bilal
         public int nombre_page { get; set; }
         public Livre(Guid id , string titre , string auteur , int annee , int nombre_page):base(id, titre, auteur, annee)
         {
-            nombre_page = nombre_page;
+            this.nombre_page = nombre_page;
         }
 
         public override void afficher_details()

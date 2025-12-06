@@ -11,7 +11,7 @@ namespace cc_El_Haoudar_Bilal
         public int taille_en_mo { get; set; }
         public documentPDF(Guid id, string titre, string auteur, int annee, int taille_en_mo) : base(id, titre, auteur, annee)
         {
-            taille_en_mo = taille_en_mo;
+            this.taille_en_mo = taille_en_mo;
         }
 
         public override void afficher_details()
